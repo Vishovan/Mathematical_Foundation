@@ -1,0 +1,11 @@
+.DS_Store
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+.idea/
+.env
+.env.*
+Reinforcement_Learning_Lab_02_v5/References/
+Stochastic_Optimization_Lab_04/References/
+Representation_and_Optimization_Lab_06_v2/L01_intro.pdf
